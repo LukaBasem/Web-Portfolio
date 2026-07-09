@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Luka Basem — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<link rel="icon" href="my logo.png" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #080b10;
@@ -35,7 +38,6 @@
     overflow-x: hidden;
   }
 
-  /* ── NOISE TEXTURE OVERLAY ── */
   body::before {
     content: '';
     position: fixed;
@@ -46,7 +48,6 @@
     opacity: 0.4;
   }
 
-  /* ── NAV ── */
   nav {
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -90,7 +91,6 @@
 
   .nav-links a:hover { color: var(--accent); }
 
-  /* ── HERO ── */
   #hero {
     min-height: 100vh;
     display: flex;
@@ -244,7 +244,6 @@
     transform: translateY(-2px);
   }
 
-  /* ── PHOTO ── */
   .hero-photo {
     position: absolute;
     right: 8vw;
@@ -303,7 +302,6 @@
     pointer-events: none;
   }
 
-  /* ── SECTION COMMON ── */
   section {
     padding: 6rem 5vw;
     position: relative;
@@ -338,7 +336,6 @@
     margin-bottom: 3rem;
   }
 
-  /* ── ABOUT ── */
   #about { background: var(--bg); }
 
   .about-grid {
@@ -427,7 +424,6 @@
     font-weight: 500;
   }
 
-  /* ── PROJECTS ── */
   #projects { background: var(--bg2); }
 
   .projects-grid {
@@ -550,7 +546,6 @@
     box-shadow: 0 8px 24px rgba(0,229,195,0.25);
   }
 
-  /* ── SKILLS ── */
   #skills { background: var(--bg); }
 
   .skills-layout {
@@ -647,7 +642,6 @@
     opacity: 0.6;
   }
 
-  /* ── EDUCATION ── */
   #education { background: var(--bg2); }
 
   .timeline {
@@ -747,7 +741,6 @@
     top: 0.2rem;
   }
 
-  /* ── VOLUNTEER ── */
   #volunteer { background: var(--bg); }
 
   .volunteer-card {
@@ -827,7 +820,6 @@
     top: 0.22rem;
   }
 
-  /* ── CONTACT ── */
   #contact { background: var(--bg2); }
 
   .contact-wrap {
@@ -888,7 +880,6 @@
     flex-shrink: 0;
   }
 
-  /* ── FORM ── */
   .contact-form {
     display: flex;
     flex-direction: column;
@@ -966,7 +957,6 @@
     box-shadow: 0 12px 32px rgba(0,229,195,0.2);
   }
 
-  /* ── FOOTER ── */
   footer {
     padding: 2rem 5vw;
     border-top: 1px solid var(--border);
@@ -984,7 +974,6 @@
 
   footer p span { color: var(--accent); }
 
-  /* ── ANIMATIONS ── */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
@@ -1001,7 +990,6 @@
     transform: translateY(0);
   }
 
-  /* ── RESPONSIVE ── */
   @media (max-width: 900px) {
     .hero-photo { display: none; }
     .about-grid, .skills-layout, .contact-wrap { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -1017,7 +1005,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <a href="#hero" class="nav-logo">LB<span>.</span></a>
   <ul class="nav-links">
@@ -1030,7 +1017,6 @@
   </ul>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="hero-grid-bg"></div>
   <div class="hero-glow"></div>
@@ -1047,7 +1033,7 @@
     </h1>
 
     <p class="hero-title">
-      <strong>Computer Science</strong> · AI & Data Engineering · Final Year
+      <strong>Computer Science</strong> · AI & Data Engineering  · Fresh Graduate
     </p>
 
     <p class="hero-desc">
@@ -1056,13 +1042,12 @@
     </p>
 
     <div class="hero-ctas">
-      <a href="#projects" class="btn-primary">View Projects →</a>
+      <a href="#projects" class="btn-primary">View Projects</a>
       <a href="mailto:lukabasem20@gmail.com" class="btn-ghost">Get in Touch</a>
     </div>
   </div>
 
-  <!-- PHOTO PLACEHOLDER — replace src with your actual photo path -->
-  <div class="hero-photo">
+   <div class="hero-photo">
     <div class="photo-frame">
            <img src="profile.png" alt="Luka Basem Wagdy" />
       
@@ -1078,7 +1063,6 @@
   </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="section-label">About Me</div>
   <h2 class="section-title fade-in">Who I Am</h2>
@@ -1086,9 +1070,9 @@
   <div class="about-grid">
     <div class="about-text fade-in">
       <p>
-        I'm a <strong>final-year Computer Science student</strong> at Thebes Academy,
-        majoring in Artificial Intelligence. I combine a deep interest in data engineering
-        with hands-on experience building real-world ML pipelines and web applications.
+        I'm a <strong>Computer Science Fresh Graduate</strong>, majoring in Artificial Intelligence.
+        Combining strong technical foundations with proven communication and leadership skills,
+        I excel at translating complex data concepts into collaborative team success. 
       </p>
       <p>
         Through the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong>, I honed
@@ -1103,11 +1087,15 @@
 
       <div class="about-stats">
         <div class="stat-card">
-          <div class="stat-num">3.09</div>
+          <div class="stat-num">3.1</div>
           <div class="stat-label">GPA / 4.0</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num">6+</div>
+          <div class="stat-num">Verry Good+</div>
+          <div class="stat-label">Grade</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">7+</div>
           <div class="stat-label">Projects Built</div>
         </div>
         <div class="stat-card">
@@ -1146,7 +1134,7 @@
       <div class="info-row">
         <div class="info-icon">📅</div>
         <div>
-          <div class="info-label">Expected Graduation</div>
+          <div class="info-label">Graduation Date</div>
           <div class="info-value">July 2026</div>
         </div>
       </div>
@@ -1175,25 +1163,45 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="section-label">Work</div>
   <h2 class="section-title fade-in">Projects</h2>
 
   <div class="projects-grid">
+  
+    <!-- إضافة مشروع التخرج (Asfor) -->
+    <div class="project-card fade-in">
+      <div class="project-top">
+        <div class="project-icon">🐦</div>
+        <span class="project-year">Jun 2026</span>
+      </div>
+      <div class="project-name">Asfor - AI Fake News Detector</div>
+      <div class="project-desc">
+        Graduation project: An Hybrid-AI Fake News Detector. Designed branding around a "sparrow" identity integrated with news verification symbols. Successfully defended end-to-end architecture. <strong>Grade: Excellent</strong>.
+      </div>
+      <div class="project-tags">
+        <span class="tag accent">Graduation Project</span>
+        <span class="tag accent">Excellent Grade</span>
+        <span class="tag">AI</span>
+        <span class="tag">Fake News Detection</span>
+        <span class="tag">Python</span>
+      </div>
+      <a href="https://github.com/LukaBasem/3asfor-Fake-News-Detector" class="project-button">View on GitHub</a>
+    </div>
 
     <div class="project-card fade-in">
       <div class="project-top">
         <div class="project-icon">✈️</div>
         <span class="project-year">Dec 2025</span>
       </div>
-      <div class="project-name">Real-time Flight Data Pipeline</div>
+      <div class="project-name">Real-time Flight Data Pipeline with Predictive Analytics</div>
       <div class="project-desc">
         End-to-end streaming data pipeline with predictive analytics. Architected data infrastructure,
         built ML models for flight predictions, and presented to stakeholders.
       </div>
       <div class="project-tags">
         <span class="tag accent">DEPI Graduation</span>
+        <span class="tag accent">TATADATA Team</span>
         <span class="tag">Python</span>
         <span class="tag">SQL</span>
         <span class="tag">ETL</span>
@@ -1220,6 +1228,7 @@
         <span class="tag">spaCy</span>
         <span class="tag">NLP</span>
       </div>
+      
     </div>
 
     <div class="project-card fade-in">
@@ -1254,7 +1263,23 @@
         <span class="tag accent">Mobile</span>
         <span class="tag">Kotlin</span>
         <span class="tag">CRUD</span>
-        <span class="tag">UI/UX</span>
+      </div>
+    </div>
+    
+    <!-- إضافة مشروع Prolog من السيرة الذاتية -->
+    <div class="project-card fade-in">
+      <div class="project-top">
+        <div class="project-icon">🧩</div>
+        <span class="project-year">Apr 2023</span>
+      </div>
+      <div class="project-name">Logic-based Problem Solver</div>
+      <div class="project-desc">
+        Developed logic-based programs using Prolog for complex problem-solving tasks.
+      </div>
+      <div class="project-tags">
+        <span class="tag accent">University</span>
+        <span class="tag">Prolog</span>
+        <span class="tag">Logic Programming</span>
       </div>
     </div>
 
@@ -1273,7 +1298,6 @@
         <span class="tag">HTML</span>
         <span class="tag">CSS</span>
         <span class="tag">JavaScript</span>
-        <span class="tag">REST API</span>
       </div>
     </div>
 
@@ -1297,7 +1321,6 @@
   </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="section-label">Expertise</div>
   <h2 class="section-title fade-in">Skills</h2>
@@ -1347,16 +1370,6 @@
             <div class="skill-bar-fill" style="width:65%"></div>
           </div>
         </div>
-
-        <div class="skill-bar-item">
-          <div class="skill-bar-head">
-            <span class="skill-bar-name">Kotlin</span>
-            <span class="skill-bar-pct">55%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" style="width:55%"></div>
-          </div>
-        </div>
       </div>
 
       <div class="skill-category">
@@ -1382,15 +1395,6 @@
           </div>
         </div>
 
-        <div class="skill-bar-item">
-          <div class="skill-bar-head">
-            <span class="skill-bar-name">NLP (NLTK / spaCy)</span>
-            <span class="skill-bar-pct">65%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" style="width:65%"></div>
-          </div>
-        </div>
       </div>
     </div>
 
@@ -1399,6 +1403,8 @@
       <div class="tech-chips">
         <span class="tech-chip"><span class="chip-dot"></span>Git / GitHub</span>
         <span class="tech-chip"><span class="chip-dot"></span>Canva Pro</span>
+        <!-- إضافة أداة الفوتوشوب المطلوبة في المهارات -->
+        <span class="tech-chip"><span class="chip-dot"></span>Photoshop</span>
         <span class="tech-chip"><span class="chip-dot"></span>Microsoft PowerPoint</span>
         <span class="tech-chip"><span class="chip-dot"></span>Python</span>
         <span class="tech-chip"><span class="chip-dot"></span>SQL</span>
@@ -1426,17 +1432,15 @@
           <span class="tech-chip"><span class="chip-dot"></span>Team Collaboration</span>
           <span class="tech-chip"><span class="chip-dot"></span>Analytical Thinking</span>
           <span class="tech-chip"><span class="chip-dot"></span>Problem Solving</span>
-          <span class="tech-chip"><span class="chip-dot"></span>Client Communication</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section id="education">
   <div class="section-label">Background</div>
-  <h2 class="section-title fade-in">Education & Training</h2>
+  <h2 class="section-title fade-in">Experience & Education</h2>
 
   <div class="timeline fade-in">
 
@@ -1445,11 +1449,11 @@
         <div class="timeline-title">Bachelor of Computer Science</div>
         <span class="timeline-date">Oct 2022 – Jul 2026</span>
       </div>
-      <div class="timeline-sub">Thebes Academy · Maadi Branch · Major: Artificial Intelligence · GPA: 3.09 / 4.0</div>
+      <div class="timeline-sub">Thebes Academy · Maadi Branch · Major: Artificial Intelligence · GPA 3.1 / 4.0 · Grade: Verry Good+</div>
       <ul class="timeline-bullets">
         <li>Specialized in AI fundamentals, data engineering, NLP, and software systems.</li>
         <li>Completed projects spanning data pipelines, mobile apps, web development, and logic programming.</li>
-        <li>Consistent GPA of 3.09/4.0 while managing team and community responsibilities.</li>
+        <li>Consistent GPA of 3.1/4.0 while managing team and community responsibilities.</li>
       </ul>
     </div>
 
@@ -1464,14 +1468,12 @@
         <li>Acquired core skills in Python, SQL, ETL pipelines, and cloud fundamentals.</li>
         <li>Presented project milestones multiple times to both technical and non-technical audiences.</li>
         <li>Completed soft skills, problem-solving, and teamwork modules.</li>
-        <li>Trained under professional freelancing coaches — secured and completed 3 freelance technical gigs.</li>
       </ul>
     </div>
 
   </div>
 </section>
 
-<!-- VOLUNTEER -->
 <section id="volunteer">
   <div class="section-label">Community</div>
   <h2 class="section-title fade-in">Volunteer & Leadership</h2>
@@ -1480,18 +1482,17 @@
     <div class="vol-icon">⭐</div>
     <div>
       <div class="vol-title">Youth Leader</div>
-      <div class="vol-org">Church Community Youth Group</div>
+      <div class="vol-org">Youth Mentorship Group</div>
       <div class="vol-period">Oct 2022 – Present</div>
       <ul class="vol-bullets">
         <li>Mentor and guide groups of teenagers (aged 13–14), fostering team collaboration, effective communication, and personal growth.</li>
-        <li>Design and organize development activities and community gatherings, enhancing team engagement and leadership building.</li>
-        <li>Served as a natural team leader across multiple university software engineering projects, coordinating structural tasks and tracking timelines.</li>
+        <li>Design and organize educational materials and community gatherings, enhancing team engagement and leadership building.</li>
+        <li>Served as a natural team leader across multiple university software engineering projects, coordinating tasks and tracking timelines.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="section-label">Contact</div>
   <h2 class="section-title fade-in">Get In Touch</h2>
@@ -1515,11 +1516,7 @@
         </a>
         <a href="https://wa.me/201273076965" target="_blank" class="contact-link">
           <div class="contact-link-icon">💬</div>
-          WhatsApp Me →
-        </a>
-        <a href="https://www.linkedin.com/in/luka-basem-l00/" target="_blank" class="contact-link">
-          <div class="contact-link-icon">💼</div>
-          LinkedIn Profile →
+          WhatsApp Me &rarr;
         </a>
       </div>
     </div>
@@ -1528,37 +1525,35 @@
       <div class="form-row">
         <div class="form-group">
           <label>Name</label>
-          <input type="text" name="name" placeholder="Your name" required/>
+          <input type="text" name="name" placeholder="Your name" required>
         </div>
         <div class="form-group">
           <label>Email</label>
-          <input type="email" name="email" placeholder="your@email.com" required/>
+          <input type="email" name="email" placeholder="your@email.com" required>
         </div>
       </div>
       <div class="form-group">
         <label>Subject</label>
-        <input type="text" name="subject" placeholder="What's this about?"/>
+        <input type="text" name="subject" placeholder="What's this about?">
       </div>
       <div class="form-group">
         <label>Message</label>
         <textarea name="message" placeholder="Tell me about your project or opportunity…" required></textarea>
       </div>
       <button type="submit" class="form-submit" id="submit-btn">
-        Send Message ↗
+        Send Message &#x2197;
       </button>
       <p id="form-status" style="margin-top:0.75rem; font-size:0.88rem; display:none;"></p>
     </form>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <p>© 2025 <span>Luka Basem Wagdy</span> — Built with passion.</p>
+  <p>&copy; 2026 <span>Luka Basem Wagdy</span> — Built with passion.</p>
   <p>Qalyubia, Egypt</p>
 </footer>
 
 <script>
-  // Scroll reveal
   const els = document.querySelectorAll('.fade-in');
   const obs = new IntersectionObserver((entries) => {
     entries.forEach((e, i) => {
@@ -1570,13 +1565,11 @@
   }, { threshold: 0.1 });
   els.forEach(el => obs.observe(el));
 
-  // Nav scroll style
   window.addEventListener('scroll', () => {
     document.querySelector('nav').style.background =
       window.scrollY > 60 ? 'rgba(8,11,16,0.97)' : 'rgba(8,11,16,0.85)';
   });
 
-  // Contact form — Formspree AJAX
   document.getElementById('contact-form').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = document.getElementById('submit-btn');
@@ -1617,7 +1610,6 @@
       status.style.display = 'block';
     }
   });
-
 </script>
 
 </body>
